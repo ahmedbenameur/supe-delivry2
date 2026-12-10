@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: "koulni",
   webDir: "dist",
   server: {
-    url: "http://localhost:3000",
+    url: "https://supe-delivry2.onrender.com/customer/login",
   },
 };
 
